@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kozy Living Estate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0f0f0f;
+      color: white;
+    }
+
+    header {
+      background: black;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(to right, #111, #222);
+    }
+
+    .hero h1 {
+      font-size: 40px;
+    }
+
+    .listings {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .price {
+      color: #00ff88;
+      font-weight: bold;
+    }
+
+    button {
+      background: #00ff88;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: black;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  KOZY LIVING ESTATE
+</header>
+
+<section class="hero">
+  <h1>Find Your Dream Home 🏡</h1>
+  <p>Modern living. Real prices. No boring vibes.</p>
+</section>
+
+<section class="listings">
+
+  <div class="card">
+    <img src="https://via.placeholder.com/400x250">
+    <div class="card-content">
+      <h3>Modern 3 Bedroom – Sandton</h3>
+      <p class="price">R 2,350,000</p>
+      <p>Pool • Security • Smart Home</p>
+      <button>Book Viewing</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/400x250">
+    <div class="card-content">
+      <h3>Luxury Apartment – Cape Town</h3>
+      <p class="price">R 1,850,000</p>
+      <p>Ocean View • Gym • Parking</p>
+      <button>Book Viewing</button>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Kozy Living Estate | South Africa
+</footer>
+
+</body>
+</html>
